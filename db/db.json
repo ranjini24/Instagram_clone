@@ -1,0 +1,302 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "Jisoo_ya",
+        "profile_pic": "/Profiles/1-pro.jpg"
+      },
+      "type": "image",
+      "image": "/Posts/1-post.jpg",
+      "video": "",
+      "thumbnail": "",
+      "caption": "Beautiful sunset 🌞 #Nature #Travel",
+      "location": "South Korea",
+      "likes": 1200,
+      "comments": [
+        {
+          "user": "La_Lisa",
+          "comment": "Wow! Amazing shot!",
+          "timestamp": "2025-02-11T14:30:00Z"
+        },
+        {
+          "user": "Jennie_ruby",
+          "comment": "Where is this place?",
+          "timestamp": "2025-02-11T15:10:00Z"
+        },
+        {
+          "user": "Current_User",
+          "comment": "za",
+          "timestamp": "2026-07-03T09:24:41.484Z"
+        },
+        {
+          "user": "Current_User",
+          "comment": "GM",
+          "timestamp": "2026-07-03T09:26:46.940Z"
+        },
+        {
+          "deleteIndex": 5
+        },
+        {
+          "deleteIndex": 5
+        },
+        {
+          "deleteIndex": 5
+        },
+        {
+          "deleteIndex": 5
+        },
+        {
+          "deleteIndex": 5
+        },
+        {
+          "deleteIndex": 4
+        },
+        {
+          "deleteIndex": 4
+        },
+        {
+          "deleteIndex": 4
+        },
+        {
+          "deleteIndex": 13
+        },
+        {
+          "deleteIndex": 13
+        },
+        {
+          "deleteIndex": 13
+        },
+        {
+          "deleteIndex": 13
+        },
+        {
+          "deleteIndex": 13
+        },
+        {
+          "deleteIndex": 13
+        },
+        {
+          "deleteIndex": 19
+        },
+        {
+          "deleteIndex": 19
+        },
+        {
+          "deleteIndex": 19
+        },
+        {
+          "deleteIndex": 19
+        },
+        {
+          "deleteIndex": 19
+        },
+        {
+          "deleteIndex": 19
+        },
+        {
+          "deleteIndex": 19
+        },
+        {
+          "deleteIndex": 19
+        },
+        {
+          "deleteIndex": 19
+        },
+        {
+          "deleteIndex": 19
+        },
+        {
+          "deleteIndex": 19
+        },
+        {
+          "deleteIndex": 19
+        },
+        {
+          "deleteIndex": 4
+        },
+        {
+          "deleteIndex": 4
+        },
+        {
+          "deleteIndex": 4
+        },
+        {
+          "deleteIndex": 19
+        },
+        {
+          "deleteIndex": 19
+        },
+        {
+          "deleteIndex": 4
+        },
+        {
+          "deleteIndex": 4
+        },
+        {
+          "deleteIndex": 4
+        },
+        {
+          "deleteIndex": 4
+        },
+        {
+          "deleteIndex": 39
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "Jennie_ruby",
+        "profile_pic": "/Profiles/2-pro.jpg"
+      },
+      "type": "image",
+      "image": "/Posts/2-post.jpg",
+      "video": "",
+      "thumbnail": "",
+      "caption": "Morning coffee ☕",
+      "location": "New York",
+      "likes": 1000,
+      "comments": [
+        {
+          "user": "La_Lisa",
+          "comment": "Looks delicious 😍",
+          "timestamp": "2025-02-11T18:45:00Z"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "La_Lisa",
+        "profile_pic": "/Profiles/3-pro.jpg"
+      },
+      "type": "image",
+      "image": "/Posts/3-thug.jpg",
+      "video": "",
+      "thumbnail": "",
+      "caption": "At Gym💪🏋️",
+      "location": "Japan",
+      "likes": 990,
+      "comments": [
+        {
+          "user": "Jisoo_ya",
+          "comment": "Work.. Work..💪",
+          "timestamp": "2025-02-12T09:20:00Z"
+        },
+        {
+          "user": "Jennie_ruby",
+          "comment": "Awesome 🔥",
+          "timestamp": "2025-02-12T09:25:00Z"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "Roses_are_Rose",
+        "profile_pic": "/Profiles/4-pro.jpg"
+      },
+      "type": "image",
+      "image": "/Posts/4-post.jpg",
+      "video": "",
+      "thumbnail": "",
+      "caption": "On MetGala✨💝",
+      "location": "Los Angeles",
+      "likes": 890,
+      "comments": [
+        {
+          "user": "Jisoo_ya",
+          "comment": "Amazing! Proud of you",
+          "timestamp": "2025-02-12T15:10:00Z"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "Won_Young",
+        "profile_pic": "/Profiles/5-pro.jpg"
+      },
+      "type": "image",
+      "image": "/Posts/5-thug.jpg",
+      "video": "",
+      "thumbnail": "",
+      "caption": "At Restaurant💗🥂✨🛍️",
+      "location": "South Korea",
+      "likes": 800,
+      "comments": [
+        {
+          "user": "Chae_won",
+          "comment": "You Are Pretty!",
+          "timestamp": "2025-02-13T08:20:00Z"
+        },
+        {
+          "user": "La_Lisa",
+          "comment": "Beautiful! ❤️",
+          "timestamp": "2025-02-13T08:25:00Z"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": 106,
+        "username": "Chae_won",
+        "profile_pic": "/Profiles/6-pro.jpg"
+      },
+      "type": "image",
+      "image": "/Posts/6-post.jpg",
+      "video": "",
+      "thumbnail": "",
+      "caption": "Dance Studio✨💃🩰",
+      "location": "South Korea",
+      "likes": 800,
+      "comments": [
+        {
+          "user": "Jisoo_ya",
+          "comment": "Amazing Chae!💗",
+          "timestamp": "2025-02-13T08:20:00Z"
+        },
+        {
+          "user": "La_Lisa",
+          "comment": "Slay! ❤️",
+          "timestamp": "2025-02-13T08:25:00Z"
+        }
+      ]
+    }
+  ],
+  "profile": {
+    "id": 106,
+    "username": "Chae_won",
+    "profile_pic": "/Profiles/6-pro.jpg"
+  },
+  "suggestions": [
+    {
+      "id": "101",
+      "username": "jisoo_ya",
+      "profile_pic": "/Profiles/1-pro.jpg"
+    },
+    {
+      "id": "104",
+      "username": "Roses_are_Rose",
+      "profile_pic": "/Profiles/4-pro.jpg"
+    },
+    {
+      "id": "102",
+      "username": "Jennie_ruby",
+      "profile_pic": "/Profiles/2-pro.jpg"
+    },
+    {
+      "id": "103",
+      "username": "La_Lisa",
+      "profile_pic": "/Profiles/3-pro.jpg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
